@@ -10,5 +10,5 @@
 | 1 | Red Team Fundamentals | ✅ | |
 | 1 | Search Skills | ✅ | |
 | 1 | Security Awareness | ✅ | |
-| 2 | What is Networking? | ✅ | |
+| 2 | What is Networking? | ✅ |[link](02-mang-va-web/what-is-networking.md)|
 | 2 | Introductory Networking | ⏳ | |
