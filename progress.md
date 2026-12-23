@@ -11,4 +11,4 @@
 | 1 | Search Skills | ✅ | |
 | 1 | Security Awareness | ✅ | |
 | 2 | What is Networking? | ✅ |[link](02-mang-va-web/what-is-networking.md)|
-| 2 | Introductory Networking | ⏳ | |
+| 2 | Introductory Networking | ✅ |[link](02-mang-va-web/introductory-networking.md)|
